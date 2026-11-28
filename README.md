@@ -1,0 +1,1 @@
+Car Price Prediction Project. This project predicts the selling price of a car based on features such as year, present price, kilometers driven, fuel type, seller type, transmission, and number of previous owners. Target variable is selling price. Dataset source: Kaggle. Models: Linear Regression and Lasso Regression, with train-test split for evaluatio
